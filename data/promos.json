@@ -1,0 +1,322 @@
+{
+    "«Дикси»": {
+        "url": "/sankt-peterburg/retailers/dixy",
+        "actions": []
+    },
+    "«Семишагофф»": {
+        "url": "/sankt-peterburg/retailers/7shagoff",
+        "actions": []
+    },
+    "«Пятёрочка»": {
+        "url": "/sankt-peterburg/retailers/5ka",
+        "actions": []
+    },
+    "«Перекрёсток»": {
+        "url": "/sankt-peterburg/retailers/perekrestok",
+        "actions": []
+    },
+    "«Монетка»": {
+        "url": "/sankt-peterburg/retailers/monetka-super",
+        "actions": []
+    },
+    "«Гипер Лента»": {
+        "url": "/sankt-peterburg/retailers/lenta-giper",
+        "actions": []
+    },
+    "«Светофор»": {
+        "url": "/sankt-peterburg/retailers/svetofor",
+        "actions": []
+    },
+    "«Супер Лента»": {
+        "url": "/sankt-peterburg/retailers/lenta-super",
+        "actions": []
+    },
+    "«Верный»": {
+        "url": "/sankt-peterburg/retailers/verno",
+        "actions": []
+    },
+    "«Fix Price»": {
+        "url": "/sankt-peterburg/retailers/fix-price",
+        "actions": []
+    },
+    "«Spar Cупермаркет»": {
+        "url": "/sankt-peterburg/retailers/spar",
+        "actions": []
+    },
+    "«Вингараж»": {
+        "url": "/sankt-peterburg/retailers/vingarazh",
+        "actions": []
+    },
+    "«Ашан»": {
+        "url": "/sankt-peterburg/retailers/auchan",
+        "actions": []
+    },
+    "«Улыбка Радуги»": {
+        "url": "/sankt-peterburg/retailers/r-ulybka",
+        "actions": []
+    },
+    "«Бристоль»": {
+        "url": "/sankt-peterburg/retailers/bristol",
+        "actions": []
+    },
+    "«Metro»": {
+        "url": "/sankt-peterburg/retailers/metro-cc",
+        "actions": []
+    },
+    "«Винлаб»": {
+        "url": "/sankt-peterburg/retailers/winelab",
+        "actions": []
+    },
+    "«Магнит Экстра»": {
+        "url": "/sankt-peterburg/retailers/magnit-ekstra",
+        "actions": []
+    },
+    "«Галамарт»": {
+        "url": "/sankt-peterburg/retailers/galamart",
+        "actions": []
+    },
+    "«Мираторг»": {
+        "url": "/sankt-peterburg/retailers/miratorg",
+        "actions": []
+    },
+    "«Ароматный мир»": {
+        "url": "/sankt-peterburg/retailers/amwine",
+        "actions": []
+    },
+    "«ВкусВилл»": {
+        "url": "/sankt-peterburg/retailers/vkusvill_offline",
+        "actions": []
+    },
+    "«Фасоль»": {
+        "url": "/sankt-peterburg/retailers/myfasol",
+        "actions": []
+    },
+    "«Рив Гош»": {
+        "url": "/sankt-peterburg/retailers/riv-gosh",
+        "actions": []
+    },
+    "«Подружка»": {
+        "url": "/sankt-peterburg/retailers/podrygka",
+        "actions": []
+    },
+    "«Детский мир»": {
+        "url": "/sankt-peterburg/retailers/detmir",
+        "actions": []
+    },
+    "«Магнит Аптека»": {
+        "url": "/sankt-peterburg/retailers/magnit-apteka",
+        "actions": []
+    },
+    "«Мпр»": {
+        "url": "/sankt-peterburg/retailers/magazin-postoyannyh-rasprodazh",
+        "actions": []
+    },
+    "«Лэтуаль»": {
+        "url": "/sankt-peterburg/retailers/letual",
+        "actions": []
+    },
+    "«Белорусская Косметика»": {
+        "url": "/sankt-peterburg/retailers/bykosmetika",
+        "actions": []
+    },
+    "«Четыре лапы»": {
+        "url": "/sankt-peterburg/retailers/4lapy",
+        "actions": []
+    },
+    "«Зоозавр»": {
+        "url": "/sankt-peterburg/retailers/zoozavr_off",
+        "actions": []
+    },
+    "«SimpleWine»": {
+        "url": "/sankt-peterburg/retailers/simplewine",
+        "actions": []
+    },
+    "«Магнит»": {
+        "url": "/sankt-peterburg/retailers/magnit-univer",
+        "actions": []
+    },
+    "«РеалЪ»": {
+        "url": "/sankt-peterburg/retailers/tdreal_spb",
+        "actions": []
+    },
+    "«АлтынКум продукты из Казахстана»": {
+        "url": "/sankt-peterburg/retailers/altynkum-produkty-iz-kazahstana",
+        "actions": []
+    },
+    "«Красное&Белое»": {
+        "url": "/sankt-peterburg/retailers/krasnoeibeloe",
+        "actions": []
+    },
+    "«Пловдив»": {
+        "url": "/sankt-peterburg/retailers/plovdiv",
+        "actions": []
+    },
+    "«М.Косметик»": {
+        "url": "/sankt-peterburg/retailers/magnit-cosmo",
+        "actions": []
+    },
+    "«Эконом»": {
+        "url": "/sankt-peterburg/retailers/lenta-ekonom",
+        "actions": []
+    },
+    "«Магнит Семейный»": {
+        "url": "/sankt-peterburg/retailers/magnit-giper",
+        "actions": []
+    },
+    "«Белорусский дворик»": {
+        "url": "/sankt-peterburg/retailers/belorusskij-dvorik",
+        "actions": []
+    },
+    "«Маяк»": {
+        "url": "/sankt-peterburg/retailers/maiak",
+        "actions": []
+    },
+    "«Красный дракон»": {
+        "url": "/sankt-peterburg/retailers/krasnyj-drakon",
+        "actions": []
+    },
+    "«Универсам Вместе»": {
+        "url": "/sankt-peterburg/retailers/universam-vmeste",
+        "actions": []
+    },
+    "«Бриз»": {
+        "url": "/sankt-peterburg/retailers/briz",
+        "actions": []
+    },
+    "«Два Берега»": {
+        "url": "/sankt-peterburg/retailers/2-berega",
+        "actions": []
+    },
+    "«Золотое яблоко»": {
+        "url": "/sankt-peterburg/retailers/zolotoe-yabloko",
+        "actions": []
+    },
+    "«Колхоз»": {
+        "url": "/sankt-peterburg/retailers/kolhoz",
+        "actions": []
+    },
+    "«Аптека 36,6»": {
+        "url": "/sankt-peterburg/retailers/apteka-366",
+        "actions": []
+    },
+    "«Горздрав»": {
+        "url": "/sankt-peterburg/retailers/gorzdrav",
+        "actions": []
+    },
+    "«Первым делом»": {
+        "url": "/sankt-peterburg/retailers/pervym-delom",
+        "actions": []
+    },
+    "«Вкустер»": {
+        "url": "/sankt-peterburg/retailers/vkuster",
+        "actions": []
+    },
+    "«Петшоп»": {
+        "url": "/sankt-peterburg/retailers/petshop1",
+        "actions": []
+    },
+    "«Лион»": {
+        "url": "/sankt-peterburg/retailers/lion-perm",
+        "actions": []
+    },
+    "«Норман»": {
+        "url": "/sankt-peterburg/retailers/norman_1",
+        "actions": []
+    },
+    "«РосАл»": {
+        "url": "/sankt-peterburg/retailers/rosal24",
+        "actions": []
+    },
+    "«ТД Домовой»": {
+        "url": "/sankt-peterburg/retailers/td-domovoj",
+        "actions": []
+    },
+    "«Азбука вкуса»": {
+        "url": "/sankt-peterburg/retailers/azbuka_vkusa",
+        "actions": []
+    },
+    "«Спортмастер»": {
+        "url": "/sankt-peterburg/retailers/sportmaster",
+        "actions": []
+    },
+    "«Лента Зоомаркет»": {
+        "url": "/sankt-peterburg/retailers/lenta-zoomarket",
+        "actions": []
+    },
+    "«ЗооОптТорг»": {
+        "url": "/sankt-peterburg/retailers/zooopttorg",
+        "actions": []
+    },
+    "«Азбука daily»": {
+        "url": "/sankt-peterburg/retailers/azbuka-daily",
+        "actions": []
+    },
+    "«О'кей доставка»": {
+        "url": "/sankt-peterburg/retailers/o-kej-dostavka",
+        "actions": []
+    },
+    "«Мокрый нос»": {
+        "url": "/sankt-peterburg/retailers/mokryi_nos",
+        "actions": []
+    },
+    "«Супер Бабилон»": {
+        "url": "/sankt-peterburg/retailers/superbabylon",
+        "actions": []
+    },
+    "«Мир кубиков»": {
+        "url": "/sankt-peterburg/retailers/mir-kubikov",
+        "actions": []
+    },
+    "«Grass»": {
+        "url": "/sankt-peterburg/retailers/grass_1",
+        "actions": []
+    },
+    "«Мильстрим»": {
+        "url": "/sankt-peterburg/retailers/milstrim",
+        "actions": []
+    },
+    "«Ле’Муррр»": {
+        "url": "/sankt-peterburg/retailers/lemurrr",
+        "actions": []
+    },
+    "«ВотОнЯ»": {
+        "url": "/sankt-peterburg/retailers/votonia",
+        "actions": []
+    },
+    "«Ladoga Wine»": {
+        "url": "/sankt-peterburg/retailers/ladoga",
+        "actions": []
+    },
+    "«Winestyle»": {
+        "url": "/sankt-peterburg/retailers/vajnstajl",
+        "actions": []
+    },
+    "«Бетховен»": {
+        "url": "/sankt-peterburg/retailers/bethowen",
+        "actions": []
+    },
+    "«Индифиш»": {
+        "url": "/sankt-peterburg/retailers/indi_fish",
+        "actions": []
+    },
+    "«Drinx»": {
+        "url": "/sankt-peterburg/retailers/drinx",
+        "actions": []
+    },
+    "«Калейдоскоп Напитки Мира»": {
+        "url": "/sankt-peterburg/retailers/napitkimira",
+        "actions": []
+    },
+    "«Золотая Балка»": {
+        "url": "/sankt-peterburg/retailers/zolotaya-balka",
+        "actions": []
+    },
+    "«Хитэк»": {
+        "url": "/sankt-peterburg/retailers/khitek",
+        "actions": []
+    },
+    "«Хмель Солод»": {
+        "url": "/sankt-peterburg/retailers/hmel_solod",
+        "actions": []
+    }
+}
